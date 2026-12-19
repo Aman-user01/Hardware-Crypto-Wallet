@@ -1,0 +1,14 @@
+# PlatformIO build output and IDE files
+firmware/.pio/
+firmware/.vscode/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
