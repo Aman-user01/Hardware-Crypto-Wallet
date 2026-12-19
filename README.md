@@ -13,6 +13,7 @@ the device shows the transaction on its own screen and signs it **only while you
 ![Laptop app](https://img.shields.io/badge/laptop%20app-Python%203-3776AB?logo=python&logoColor=white)
 ![Network](https://img.shields.io/badge/network-Sepolia%20testnet-627EEA?logo=ethereum&logoColor=white)
 ![Use](https://img.shields.io/badge/use-TESTNET%20ONLY-red)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 <table>
   <tr>
@@ -50,6 +51,7 @@ the device shows the transaction on its own screen and signs it **only while you
 - [Troubleshooting](#troubleshooting)
 - [Limitations and future work](#limitations-and-future-work)
 - [Acknowledgements](#acknowledgements)
+- [License](#license)
 
 ---
 
@@ -412,6 +414,10 @@ Standards: [BIP-39](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawi
 [BIP-44](https://github.com/bitcoin/bips/blob/master/bip-0044.mediawiki),
 [EIP-55](https://eips.ethereum.org/EIPS/eip-55), [EIP-155](https://eips.ethereum.org/EIPS/eip-155),
 [EIP-1559](https://eips.ethereum.org/EIPS/eip-1559), [RFC 6979](https://www.rfc-editor.org/rfc/rfc6979).
+
+## License
+
+Released under the [MIT License](LICENSE). The libraries it uses keep their own licenses.
 
 ---
 
